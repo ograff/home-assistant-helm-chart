@@ -2,6 +2,30 @@ apiVersion: v1
 entries:
   home-assistant:
   - apiVersion: v2
+    appVersion: 2026.12.3
+    created: "2026-12-19T22:15:07.852679809Z"
+    description: Automatically Updated Helm Chart for Home Assistant
+    digest: 0c7abd0530a22bec2ba31b8169fb8f3c8ceb412b2a0ea916e2bf666391a8798e
+    home: https://github.com/pajikos/home-assistant-helm-chart
+    icon: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Home_Assistant_Logo.svg/519px-Home_Assistant_Logo.svg.png
+    keywords:
+    - home-assistant
+    - hass
+    - homeassistant
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - email: sklenar.pav@gmail.com
+      name: pajikos
+    name: home-assistant
+    sources:
+    - https://github.com/pajikos/home-assistant-helm-chart
+    - https://github.com/cdr/code-server
+    - https://github.com/pajikos/home-assistant-helm-chart/tree/main/charts/home-assistant
+    type: application
+    urls:
+    - https://github.com/ograff/home-assistant-helm-chart/releases/download/home-assistant-0.3.98/home-assistant-0.3.98.tgz
+    version: 0.3.98
+  - apiVersion: v2
     appVersion: 2026.12.2
     created: "2026-12-11T03:34:44.924757463Z"
     description: Automatically Updated Helm Chart for Home Assistant
@@ -5196,4 +5220,4 @@ entries:
     urls:
     - https://github.com/pajikos/home-assistant-helm-chart/releases/download/home-assistant-0.1.40/home-assistant-0.1.40.tgz
     version: 0.1.40
-generated: "2026-12-11T03:34:44.925128062Z"
+generated: "2026-12-19T22:15:07.852989818Z"
